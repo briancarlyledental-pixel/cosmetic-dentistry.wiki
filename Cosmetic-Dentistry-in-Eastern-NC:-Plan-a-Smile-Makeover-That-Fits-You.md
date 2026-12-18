@@ -6,6 +6,7 @@ A chipped tooth or dark stain can stand out in photos and everyday conversations
 A smile makeover is a personal treatment plan, not one standard procedure. Start by naming what bothers you most: tooth color, shape, spacing, or alignment. Your dentist can explain which changes are possible and what each option involves.
 
 **Separate cosmetic concerns from oral health needs**
+
 Before recommending cosmetic care, a dentist may check your teeth, gums, existing dental work, and bite. This helps identify issues that could affect treatment. Decay or gum disease may need care before elective cosmetic work begins.
 
 **Bring clear goals and questions to a consultation**
